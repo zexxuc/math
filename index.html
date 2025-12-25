@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Функции и их графики</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Функции и их графики</h1>
+
+<div class="controls">
+    <label>Тип функции:</label>
+    <select id="funcType">
+        <option value="linear">Линейная y = kx</option>
+        <option value="quadratic">Квадратичная y = kx²</option>
+        <option value="power">Степенная y = xᵏ</option>
+        <option value="exp">Показательная y = kˣ</option>
+        <option value="log">Логарифмическая y = logₖ(x)</option>
+    </select>
+
+    <label>Коэффициент k:</label>
+    <input type="range" id="kRange" min="1" max="5" step="0.1" value="1">
+    <span id="kValue">1</span>
+</div>
+
+<canvas id="graph" width="500" height="500"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

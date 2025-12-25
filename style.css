@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.controls {
+    margin-bottom: 15px;
+}
+
+label {
+    margin: 0 5px;
+}
+
+canvas {
+    background: white;
+    border: 1px solid black;
+}
