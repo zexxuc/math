@@ -17,11 +17,20 @@
         <option value="power">Степенная y = xᵏ</option>
         <option value="exp">Показательная y = kˣ</option>
         <option value="log">Логарифмическая y = logₖ(x)</option>
+        <option value="custom">Своя формула</option>
     </select>
+
+    <br><br>
 
     <label>Коэффициент k:</label>
     <input type="range" id="kRange" min="1" max="5" step="0.1" value="1">
     <span id="kValue">1</span>
+
+    <br><br>
+
+    <label>y = </label>
+    <input type="text" id="formulaInput" placeholder="например: x*x или 2*x">
+    <button id="drawBtn">Построить</button>
 </div>
 
 <canvas id="graph" width="500" height="500"></canvas>
@@ -29,3 +38,4 @@
 <script src="script.js"></script>
 </body>
 </html>
+
